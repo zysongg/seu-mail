@@ -1,0 +1,12 @@
+# Only publish reviewed project files. Mail, contacts and credentials stay local.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SKILL.md
+!/agents/
+!/agents/openai.yaml
+!/scripts/
+!/scripts/seu_mail.py
+!/tests/
+!/tests/test_seu_mail.py

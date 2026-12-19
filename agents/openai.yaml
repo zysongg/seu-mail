@@ -1,0 +1,4 @@
+interface:
+  display_name: "东南大学邮箱"
+  short_description: "查找校邮通知、提取待办和截止日期、下载附件，确认后发信"
+  default_prompt: "请用 $seu-mail 查看学校邮箱最近 20 封未读邮件，按截止时间列出需要我处理的事项。"
